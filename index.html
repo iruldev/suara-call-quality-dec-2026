@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>INTERNAL - Call Quality Kraken - Dec 2026</title>
+<style>
+:root{--bg:#0b1220;--panel:#111c2e;--panel2:#16243a;--line:#22334d;--txt:#e8eefc;--mut:#93a4bf;
+--good:#22c55e;--warn:#f59e0b;--bad:#ef4444;--info:#38bdf8;--vio:#a78bfa;--maxw:1120px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--info)}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:32px 24px 80px}
+header.hero{border-bottom:1px solid var(--line);padding-bottom:26px;margin-bottom:8px}
+.eyebrow{color:var(--mut);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px}
+h1{font-size:33px;line-height:1.2;margin:0 0 12px;letter-spacing:-.6px}
+.sub{color:var(--mut);font-size:14.5px;max-width:820px;margin:0}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.badge{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:12.5px;color:var(--mut)}
+.badge b{color:var(--txt);font-weight:600}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin:22px 0 30px;position:sticky;top:0;background:linear-gradient(var(--bg) 75%,transparent);padding:10px 0;z-index:5}
+nav.toc a{font-size:13px;color:var(--mut);text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:6px 11px;background:var(--panel)}
+nav.toc a:hover{color:var(--txt);border-color:#3b5478}
+h2{font-size:22px;margin:44px 0 6px;letter-spacing:-.3px}
+h2 .num{color:#3b5478;margin-right:8px;font-variant-numeric:tabular-nums}
+.lede{color:var(--mut);font-size:14px;margin:0 0 18px;max-width:840px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:24px 0 8px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.kpi .n{font-size:27px;font-weight:700;letter-spacing:-.5px;line-height:1.15}
+.kpi .k{color:var(--mut);font-size:12.5px;margin-top:4px}
+.verdicts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:18px 0}
+.v{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:12px;padding:15px 17px}
+.v.ok{border-left-color:var(--good)}.v.warn{border-left-color:var(--warn)}.v.bad{border-left-color:var(--bad)}
+.v .t{font-weight:650;font-size:14.5px;margin-bottom:5px}
+.v .s{color:var(--mut);font-size:13.5px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:14px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}}
+.card h3{font-size:15px;margin:0 0 2px}
+.card .cap{color:var(--mut);font-size:12.5px;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;color:var(--mut);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.06em;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:bottom}
+td{padding:9px 10px;border-bottom:1px solid #1a2740;vertical-align:top}
+tr:last-child td{border-bottom:none}
+td.num,th.num,td.mono{font-variant-numeric:tabular-nums;text-align:right;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.8px}
+td.note{color:var(--mut);font-size:12.8px}
+.mk{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:6px;font-weight:700;font-size:12px}
+.mk.ok{background:rgba(34,197,94,.16);color:var(--good)}
+.mk.warn{background:rgba(245,158,11,.16);color:var(--warn)}
+.mk.bad{background:rgba(239,68,68,.16);color:var(--bad)}
+.chip{display:inline-block;border-radius:6px;padding:2px 8px;font-size:11.5px;font-weight:600;letter-spacing:.02em}
+.chip.p0{background:rgba(239,68,68,.15);color:#fca5a5}
+.chip.p1{background:rgba(245,158,11,.15);color:#fcd34d}
+.chip.p2{background:rgba(56,189,248,.14);color:#7dd3fc}
+.chip.g{background:rgba(34,197,94,.14);color:#86efac}
+.chart{width:100%;height:auto;display:block}
+.chart.small{max-width:340px}
+.lbl{fill:#cbd7ee;font-size:12.5px}
+.val{fill:#e8eefc;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
+.pct{fill:#93a4bf;font-weight:400}
+.bar-good{fill:#22c55e}.bar-muted{fill:#3b5478}
+.axis{stroke:#2b3f5c;stroke-width:1}
+.pval{fill:#e8eefc;font-size:11.5px;font-variant-numeric:tabular-nums}
+.pxlab{fill:#8296b3;font-size:10.5px}
+.legend{fill:#cbd7ee;font-size:12px}
+.legend.num{font-variant-numeric:tabular-nums;fill:#93a4bf}
+.donut-num{fill:#f8fafc;font-size:19px;font-weight:700;text-anchor:middle}
+.donut-sub{fill:#93a4bf;font-size:9.5px;text-anchor:middle}
+.seg{fill:#08111f;font-size:11px;font-weight:700}
+.pattern{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.pattern .ph{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.pattern .pn{color:#3b5478;font-weight:700;font-size:13px}
+.pattern .pt{font-weight:650;font-size:14.5px}
+.pattern .pm{color:var(--info);font-size:12.5px;font-variant-numeric:tabular-nums}
+.pattern p{margin:7px 0 0;color:var(--mut);font-size:13.5px}
+.quote{border-left:3px solid #2b3f5c;padding:2px 0 2px 12px;color:#b9c8e0;font-size:13px;margin:8px 0 0;font-family:ui-monospace,Menlo,monospace}
+details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0}
+summary{cursor:pointer;font-weight:600;font-size:14px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.filters button{background:var(--panel2);color:var(--mut);border:1px solid var(--line);border-radius:8px;padding:6px 11px;font-size:12.5px;cursor:pointer;font-family:inherit}
+.filters button.on{background:#1d3350;color:var(--txt);border-color:#3b5478}
+.tbl-scroll{max-height:520px;overflow:auto;border:1px solid var(--line);border-radius:10px}
+.tbl-scroll table{font-size:12.8px}
+.tbl-scroll thead th{position:sticky;top:0;background:#132038;z-index:1}
+.v-ok{color:var(--good);font-weight:700}.v-deb{color:var(--warn);font-weight:700}.v-bad{color:var(--bad);font-weight:700}
+footer{margin-top:50px;border-top:1px solid var(--line);padding-top:18px;color:var(--mut);font-size:12.5px}
+.note-list{color:var(--mut);font-size:13.5px;padding-left:20px;margin:8px 0}
+.note-list li{margin:5px 0}
+.note-list b{color:var(--txt)}
+@media print{body{background:#fff;color:#111}nav.toc{display:none}.card,.kpi,.v,.pattern,details{background:#fff;border-color:#ddd}
+ .lbl,.val,.pval,.legend,.donut-num{fill:#111}.pxlab{fill:#555}.axis{stroke:#ccc}}
+</style></head>
+<body><div class="wrap">
+
+<header class="hero">
+  <p class="eyebrow">Call quality audit &middot; SUARA &times; Kraken</p>
+  <h1>Do the transcript and the analysis agree?<br><span style="color:#93a4bf;font-weight:400">Kraken calls, December 1&ndash;11, 2026</span></h1>
+  <p class="sub">Short answer: <b>partly</b>. On normal conversations the analysis matches the transcript. The mismatches cluster into four patterns, and the wrong labels are written back to Kraken.</p>
+  <div class="badges">
+    <span class="badge"><b>2,287</b> connected Kraken calls</span>
+    <span class="badge">out of <b>123,201</b> dial attempts</span>
+    <span class="badge">source: <b>PROD platformdb</b> (read-only)</span>
+    <span class="badge">manual judge: <b>AI</b>, not human QA</span>
+  </div>
+</header>
+
+<nav class="toc">
+  <a href="#at-a-glance">At a glance</a><a href="#volume">Call volume</a><a href="#phases">Trend by phase</a>
+  <a href="#fit">Do they agree?</a><a href="#patterns">4 patterns</a><a href="#sample">41-call sample</a>
+  <a href="#actions">Recommendations</a><a href="#limits">Limits &amp; corrections</a>
+</nav>
+
+<h2 id="at-a-glance"><span class="num">01</span>At a glance</h2>
+<p class="lede">Four dimensions are scored separately, because complete data is not the same thing as correct content.</p>
+<div class="verdicts">
+  <div class="v ok"><div class="t">Data completeness &middot; good</div><div class="s">98.9% of connected calls have a transcript, 100% have an analysis, and all of them were written back to Kraken.</div></div>
+  <div class="v warn"><div class="t">Transcript &middot; changed, not clearly better</div><div class="s">The new STT (Dec 3) added timestamps and removed foreign-word hallucinations, but speech is now split into fragments.</div></div>
+  <div class="v warn"><div class="t">Content fit &middot; partial</div><div class="s">Evidence quotes are accurate 98.0% and the logic between checks is consistent, but four patterns fail systematically.</div></div>
+  <div class="v bad"><div class="t">Evidence traceability &middot; poor</div><div class="s">Cited turn numbers match the DB only 53% of the time, dropping to 29% since Dec 7.</div></div>
+</div>
+
+<div class="kpis">
+  <div class="kpi"><div class="n">2,287</div><div class="k">connected Kraken calls (duration &gt; 0)</div></div>
+  <div class="kpi"><div class="n">417 <span style="font-size:15px;color:#93a4bf">(18.2%)</span></div><div class="k">answered by a machine: voicemail / anti-spam / IVR</div></div>
+  <div class="kpi"><div class="n">1,692</div><div class="k">callbacks to Kraken carrying <code>findings</code> (of 2,301)</div></div>
+  <div class="kpi"><div class="n">41</div><div class="k">calls read in full to score labels against the conversation</div></div>
+</div>
+
+<h2 id="volume"><span class="num">02</span>Call volume</h2>
+<p class="lede">The population scored here is <b>connected</b> calls, not dial attempts. The ratio is roughly 1 in 54.</p>
+<div class="card">
+  <h3>From dial attempt to something you can score</h3>
+  <div class="cap">logarithmic scale &mdash; bar length is not proportional to the numbers</div>
+  <svg viewBox="0 0 720 250" role="img" aria-label="Funnel from dial attempts to transcripts" class="chart"><text x="0" y="18" class="lbl">Dial attempts</text><rect x="0" y="26" width="455.7" height="24" rx="5" class="bar-muted"/><text x="465.7" y="43" class="val">123,201 <tspan class="pct">(100%)</tspan></text><text x="0" y="72" class="lbl">Connected (ended)</text><rect x="0" y="80" width="39.0" height="24" rx="5" class="bar-good"/><text x="49.0" y="97" class="val">2,301 <tspan class="pct">(1.87%)</tspan></text><text x="0" y="126" class="lbl">Duration > 0</text><rect x="0" y="134" width="38.4" height="24" rx="5" class="bar-good"/><text x="48.4" y="151" class="val">2,287 <tspan class="pct">(1.86%)</tspan></text><text x="0" y="180" class="lbl">Has a transcript</text><rect x="0" y="188" width="37.2" height="24" rx="5" class="bar-good"/><text x="47.2" y="205" class="val">2,261 <tspan class="pct">(1.84%)</tspan></text></svg>
+</div>
+<div class="grid2">
+  <div class="card"><h3>Why 120,900 attempts failed</h3><div class="cap">status <code>failed</code>, Dec 1&ndash;11</div><svg viewBox="0 0 460 160" role="img" aria-label="Composition of failed attempts" class="chart"><circle cx="76" cy="76" r="54" fill="none" stroke="#94a3b8" stroke-width="20" stroke-dasharray="318.08 339.29" stroke-dashoffset="-0.00" transform="rotate(-90 76 76)"/><circle cx="76" cy="76" r="54" fill="none" stroke="#ef4444" stroke-width="20" stroke-dasharray="17.53 339.29" stroke-dashoffset="-318.08" transform="rotate(-90 76 76)"/><circle cx="76" cy="76" r="54" fill="none" stroke="#f59e0b" stroke-width="20" stroke-dasharray="3.62 339.29" stroke-dashoffset="-335.61" transform="rotate(-90 76 76)"/><circle cx="76" cy="76" r="54" fill="none" stroke="#a78bfa" stroke-width="20" stroke-dasharray="1.36 339.29" stroke-dashoffset="-339.23" transform="rotate(-90 76 76)"/><text x="76" y="78" class="donut-num">93.7%</text><text x="76" y="98" class="donut-sub">not answered</text><rect x="165" y="27" width="11" height="11" rx="2" fill="#94a3b8"/><text x="184" y="36" class="legend">no_answer</text><text x="455" y="36" class="legend num" text-anchor="end">113,341 (93.7%)</text><rect x="165" y="53" width="11" height="11" rx="2" fill="#ef4444"/><text x="184" y="62" class="legend">carrier_unavailable</text><text x="455" y="62" class="legend num" text-anchor="end">6,248 (5.2%)</text><rect x="165" y="79" width="11" height="11" rx="2" fill="#f59e0b"/><text x="184" y="88" class="legend">invalid_number</text><text x="455" y="88" class="legend num" text-anchor="end">1,290 (1.1%)</text><rect x="165" y="105" width="11" height="11" rx="2" fill="#a78bfa"/><text x="184" y="114" class="legend">other</text><text x="455" y="114" class="legend num" text-anchor="end">21 (0.0%)</text></svg></div>
+  <div class="card"><h3>Connected calls per day</h3><div class="cap">Dec 5 was the blast day at 1,050 calls; no calls on Dec 6; Dec 11 is partial</div><svg viewBox="0 0 720 150" role="img" aria-label="Connected calls per day" class="chart"><line x1="30" y1="126" x2="690" y2="126" class="axis"/><rect x="34.0" y="114.8" width="58.0" height="11.2" rx="3" fill="#3b82f6"/><text x="63.0" y="108.8" class="pval" text-anchor="middle">126</text><text x="63.0" y="143" class="pxlab" text-anchor="middle">1</text><rect x="100.0" y="123.4" width="58.0" height="2.6" rx="3" fill="#3b82f6"/><text x="129.0" y="117.4" class="pval" text-anchor="middle">29</text><text x="129.0" y="143" class="pxlab" text-anchor="middle">2</text><rect x="166.0" y="119.3" width="58.0" height="6.7" rx="3" fill="#3b82f6"/><text x="195.0" y="113.3" class="pval" text-anchor="middle">75</text><text x="195.0" y="143" class="pxlab" text-anchor="middle">3</text><rect x="232.0" y="92.5" width="58.0" height="33.5" rx="3" fill="#3b82f6"/><text x="261.0" y="86.5" class="pval" text-anchor="middle">376</text><text x="261.0" y="143" class="pxlab" text-anchor="middle">4</text><rect x="298.0" y="32.5" width="58.0" height="93.5" rx="3" fill="#f59e0b"/><text x="327.0" y="26.5" class="pval" text-anchor="middle">1,050</text><text x="327.0" y="143" class="pxlab" text-anchor="middle">5</text><rect x="364.0" y="116.2" width="58.0" height="9.8" rx="3" fill="#3b82f6"/><text x="393.0" y="110.2" class="pval" text-anchor="middle">110</text><text x="393.0" y="143" class="pxlab" text-anchor="middle">7</text><rect x="430.0" y="121.4" width="58.0" height="4.6" rx="3" fill="#3b82f6"/><text x="459.0" y="115.4" class="pval" text-anchor="middle">52</text><text x="459.0" y="143" class="pxlab" text-anchor="middle">8</text><rect x="496.0" y="92.0" width="58.0" height="34.0" rx="3" fill="#3b82f6"/><text x="525.0" y="86.0" class="pval" text-anchor="middle">382</text><text x="525.0" y="143" class="pxlab" text-anchor="middle">9</text><rect x="562.0" y="119.5" width="58.0" height="6.5" rx="3" fill="#3b82f6"/><text x="591.0" y="113.5" class="pval" text-anchor="middle">73</text><text x="591.0" y="143" class="pxlab" text-anchor="middle">10</text><rect x="628.0" y="124.8" width="58.0" height="1.2" rx="3" fill="#3b82f6"/><text x="657.0" y="118.8" class="pval" text-anchor="middle">14</text><text x="657.0" y="143" class="pxlab" text-anchor="middle">11</text></svg></div>
+</div>
+
+<h2 id="phases"><span class="num">03</span>Trend by phase</h2>
+<p class="lede">Phases are cut at real system changes, not calendar boundaries: STT switched on Dec 2 at 16:29, the analysis contract changed on Dec 7 at 08:01. The analysis model and the live model did not change during December.</p>
+<div class="card">
+<table>
+<thead><tr><th>Measure</th><th class="num">A: Dec 1&ndash;2</th><th class="num">B: Dec 3&ndash;5</th><th class="num">C: Dec 7&ndash;11</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td>Calls (n)</td><td class="num">155</td><td class="num">1,501</td><td class="num">631</td><td class="note">A is small; the A-to-B shift is statistically weak</td></tr>
+<tr><td>Turns per call</td><td class="num">3.9</td><td class="num">8.8</td><td class="num">8.3</td><td class="note">the new STT splits speech into more turns</td></tr>
+<tr><td>Median agent turn (chars)</td><td class="num">135</td><td class="num">49</td><td class="num">48</td><td class="note">shorter means more fragmented</td></tr>
+<tr><td>Consecutive agent turns (%)</td><td class="num">11</td><td class="num">35</td><td class="num">35</td><td class="note">one sentence split across turns</td></tr>
+<tr><td>Timestamps available (%)</td><td class="num">0</td><td class="num">100</td><td class="num">100</td><td class="note">response gaps now measurable (median 1.0&ndash;1.3 s)</td></tr>
+<tr><td>Answered by a machine (%)</td><td class="num">43</td><td class="num">9</td><td class="num">35</td><td class="note">main confounder: swings 7&ndash;48% per day</td></tr>
+<tr><td>Core checks empty, human calls (%)</td><td class="num">37</td><td class="num">34</td><td class="num">40</td><td class="note">no improvement that holds</td></tr>
+<tr><td>Evidence quote found in transcript (%)</td><td class="num">99.6</td><td class="num">98.2</td><td class="num">97.0</td><td class="note">the analysis does not invent quotes</td></tr>
+<tr><td>Cited turn number matches (%)</td><td class="num">74</td><td class="num">59</td><td class="num">29</td><td class="note">best numbering convention I tested</td></tr>
+<tr><td>Confidence = &quot;low&quot; (%)</td><td class="num">100.0</td><td class="num">99.8</td><td class="num">99.6</td><td class="note">the field carries no information</td></tr>
+</tbody></table>
+</div>
+<div class="grid2">
+  <div class="card"><h3>Agent turns got shorter</h3><div class="cap">median characters per turn</div><svg viewBox="0 0 300 150" role="img" aria-label="turn length trend" class="chart small"><line x1="26" y1="124" x2="274" y2="124" class="axis"/><polyline points="34.0,39.6 150.0,93.5 266.0,93.9" fill="none" stroke="#f59e0b" stroke-width="2.5"/><circle cx="34.0" cy="39.6" r="4.5" fill="#f59e0b" stroke="#fff" stroke-width="1.5"/><text x="34.0" y="28.6" class="pval" text-anchor="middle">135</text><text x="34.0" y="141" class="pxlab" text-anchor="middle">A: Dec 1-2</text><circle cx="150.0" cy="93.5" r="4.5" fill="#f59e0b" stroke="#fff" stroke-width="1.5"/><text x="150.0" y="82.5" class="pval" text-anchor="middle">49</text><text x="150.0" y="141" class="pxlab" text-anchor="middle">B: Dec 3-5</text><circle cx="266.0" cy="93.9" r="4.5" fill="#f59e0b" stroke="#fff" stroke-width="1.5"/><text x="266.0" y="82.9" class="pval" text-anchor="middle">48</text><text x="266.0" y="141" class="pxlab" text-anchor="middle">C: Dec 7-11</text></svg></div>
+  <div class="card"><h3>Evidence got harder to trace</h3><div class="cap">% of cited turn numbers that match the DB</div><svg viewBox="0 0 300 150" role="img" aria-label="turn match trend" class="chart small"><line x1="26" y1="124" x2="274" y2="124" class="axis"/><polyline points="34.0,54.4 150.0,68.1 266.0,96.9" fill="none" stroke="#ef4444" stroke-width="2.5"/><circle cx="34.0" cy="54.4" r="4.5" fill="#ef4444" stroke="#fff" stroke-width="1.5"/><text x="34.0" y="43.4" class="pval" text-anchor="middle">74</text><text x="34.0" y="141" class="pxlab" text-anchor="middle">A: Dec 1-2</text><circle cx="150.0" cy="68.1" r="4.5" fill="#ef4444" stroke="#fff" stroke-width="1.5"/><text x="150.0" y="57.1" class="pval" text-anchor="middle">59</text><text x="150.0" y="141" class="pxlab" text-anchor="middle">B: Dec 3-5</text><circle cx="266.0" cy="96.9" r="4.5" fill="#ef4444" stroke="#fff" stroke-width="1.5"/><text x="266.0" y="85.9" class="pval" text-anchor="middle">29</text><text x="266.0" y="141" class="pxlab" text-anchor="middle">C: Dec 7-11</text></svg></div>
+</div>
+
+<h2 id="fit"><span class="num">04</span>Do they agree?</h2>
+<p class="lede">&ldquo;Agree&rdquo; means the analysis content is supported by the transcript content. This tests transcript against analysis, not transcript against the original audio (I did not listen to audio).</p>
+<div class="card">
+<h3>Automated checks, all December calls</h3><div class="cap">n = 2,260 calls with a valid transcript and analysis</div>
+<table><thead><tr><th>Check</th><th>Result</th><th></th><th>Reading</th></tr></thead><tbody>
+<tr><td>Evidence quote exists in transcript</td><td class="mono">98.0%</td><td><span class="mk ok">✓</span></td><td class="note">the analysis rests on real text</td></tr>
+<tr><td>Logic between checks is consistent</td><td class="mono">≤ 1% per day</td><td><span class="mk ok">✓</span></td><td class="note">no promise &lsquo;confirmed back&rsquo; without being &lsquo;captured&rsquo;</td></tr>
+<tr><td>Positive label on machine calls</td><td class="mono">0 calls</td><td><span class="mk ok">✓</span></td><td class="note">no voicemail treated as a payment promise</td></tr>
+<tr><td>&lsquo;Cooperative&rsquo; with no customer speech</td><td class="mono">0 of 320</td><td><span class="mk ok">✓</span></td><td class="note">correct for calls with no customer audio</td></tr>
+<tr><td>Payment promise without a customer time word</td><td class="mono">14 of 421</td><td><span class="mk ok">✓</span></td><td class="note">the label rests on what the customer said</td></tr>
+<tr><td>Cited turn number matches the DB</td><td class="mono">53%</td><td><span class="mk bad">✗</span></td><td class="note">evidence cannot be traced to its turn</td></tr>
+<tr><td>Machine calls labelled &lsquo;not cooperative&rsquo;</td><td class="mono">≈90% of 417</td><td><span class="mk bad">✗</span></td><td class="note">pattern 1: machines counted as refusals</td></tr>
+<tr><td>&lsquo;Cooperative&rsquo; with ≤ 1 customer turn</td><td class="mono">272</td><td><span class="mk warn">!</span></td><td class="note">pattern 2: 25.1% of all yes labels</td></tr>
+<tr><td>Identity label &lsquo;no&rsquo;</td><td class="mono">40.1%</td><td><span class="mk warn">!</span></td><td class="note">85% with no amount mentioned: means unconfirmed</td></tr>
+<tr><td>Confidence = &lsquo;low&rsquo;</td><td class="mono">99.8%</td><td><span class="mk bad">✗</span></td><td class="note">does not separate strong from weak findings</td></tr>
+</tbody></table>
+</div>
+
+<h2 id="patterns"><span class="num">05</span>Four patterns of mismatch</h2>
+<div class="pattern"><div class="ph"><span class="pn">PATTERN 1</span><span class="pt">Calls answered by a machine count as a customer refusal</span><span class="pm">417 calls &middot; ≈90% labelled &lsquo;not cooperative&rsquo;</span></div>
+<p>Voicemail and carrier anti-spam have no category of their own, so they land on the same label as a customer who genuinely refuses. In one call an anti-spam intercept was even labelled &ldquo;objection present&rdquo; with negative sentiment. The good side: the agent did detect voicemail and left a message correctly.</p></div>
+<div class="pattern"><div class="ph"><span class="pn">PATTERN 2</span><span class="pt">A single reflexive word counts as cooperation</span><span class="pm">272 calls labelled &lsquo;yes&rsquo; with ≤ 1 customer turn</span></div>
+<p>&ldquo;Halo.&rdquo;, &ldquo;Iya.&rdquo;, &ldquo;Dua.&rdquo; spoken before or in the middle of the agent&rsquo;s greeting are used as proof of cooperation. Of 7 such calls in the sample, 5 were wrong, 1 correct (an answer to a permission request), 1 debatable. The count flags candidates; it is not a population error rate.</p></div>
+<div class="pattern"><div class="ph"><span class="pn">PATTERN 3</span><span class="pt">STT mishearing propagates into labels</span><span class="pm">4 cases seen in the sample</span></div>
+<p>Misheard words get read as objection, refusal or negative sentiment &mdash; and the agent sometimes responds to them too. Examples: a misheard word triggered an objection label; the customer&rsquo;s side talk with someone else triggered negative sentiment; one payment-promise evidence quote was entirely hallucinated text.</p>
+<div class="quote">Evidence used by the analysis, example: a fragment of customer speech that carries no meaning &mdash; not a quote you can trust</div></div>
+<div class="pattern"><div class="ph"><span class="pn">PATTERN 4</span><span class="pt">The identity label is ambiguous and sometimes inverted</span><span class="pm">40.1% labelled &lsquo;no&rsquo; &middot; 85% with no amount</span></div>
+<p>The code name merges two different things: <i>identity not confirmed</i> and <i>amount disclosed before confirmation</i>. Anyone reading &ldquo;no&rdquo; as a violation will misread it. Two sample calls are inverted: the customer confirmed before the amount, yet the label says &ldquo;no&rdquo;.</p></div>
+
+<h2 id="sample"><span class="num">06</span>The 41-call sample read in full</h2>
+<p class="lede">The sample is purposive: it deliberately includes suspicious categories (very short calls, machine calls, identity labels, payment promises) plus a few normal calls as controls. It shows the <b>kinds</b> of error, not the population error rate.</p>
+<div class="grid2">
+  <div class="card"><h3>Key label verdicts</h3><div class="cap">✓ correct &middot; ~ debatable &middot; ✗ wrong / unsupported</div>
+    <svg viewBox="0 0 320 54" role="img" aria-label="Identity verdicts" class="chart small"><text x="0" y="12" class="lbl">Identity</text><rect x="0.0" y="20" width="240.0" height="18" rx="3" fill="#16a34a"/><text x="121.0" y="33" class="seg" text-anchor="middle">31</text><rect x="242.0" y="20" width="60.4" height="18" rx="3" fill="#f59e0b"/><text x="273.2" y="33" class="seg" text-anchor="middle">8</text><rect x="304.4" y="20" width="13.6" height="18" rx="3" fill="#dc2626"/><text x="0" y="50" class="pxlab">green correct 31 · amber debatable 8 · red wrong 2</text></svg><svg viewBox="0 0 320 54" role="img" aria-label="Cooperative verdicts" class="chart small"><text x="0" y="12" class="lbl">Cooperative</text><rect x="0.0" y="20" width="122.9" height="18" rx="3" fill="#16a34a"/><text x="62.4" y="33" class="seg" text-anchor="middle">16</text><rect x="124.9" y="20" width="68.2" height="18" rx="3" fill="#f59e0b"/><text x="160.0" y="33" class="seg" text-anchor="middle">9</text><rect x="195.1" y="20" width="122.9" height="18" rx="3" fill="#dc2626"/><text x="257.6" y="33" class="seg" text-anchor="middle">16</text><text x="0" y="50" class="pxlab">green correct 16 · amber debatable 9 · red wrong 16</text></svg><svg viewBox="0 0 320 54" role="img" aria-label="Payment promise verdicts" class="chart small"><text x="0" y="12" class="lbl">Payment promise</text><rect x="0.0" y="20" width="263.4" height="18" rx="3" fill="#16a34a"/><text x="132.7" y="33" class="seg" text-anchor="middle">34</text><rect x="265.4" y="20" width="29.2" height="18" rx="3" fill="#f59e0b"/><text x="281.0" y="33" class="seg" text-anchor="middle">4</text><rect x="296.6" y="20" width="21.4" height="18" rx="3" fill="#dc2626"/><text x="308.3" y="33" class="seg" text-anchor="middle">3</text><text x="0" y="50" class="pxlab">green correct 34 · amber debatable 4 · red wrong 3</text></svg></div>
+  <div class="card"><h3>Split by call type</h3><div class="cap">machine calls are the most systematic case</div>
+    <table><thead><tr><th>Label</th><th class="num">Human ✓/~</th><th class="num">Machine ✓/~</th><th class="num">✗ total</th></tr></thead><tbody>
+    <tr><td>Identity</td><td class="num">27 / 5</td><td class="num">4 / 3</td><td class="num">2</td></tr>
+    <tr><td>Cooperative</td><td class="num">16 / 9</td><td class="num">0 / 0</td><td class="num">16</td></tr>
+    <tr><td>Payment promise</td><td class="num">29 / 2</td><td class="num">5 / 2</td><td class="num">3</td></tr>
+    </tbody></table>
+    <p class="note" style="font-size:12.8px">11 of 41 calls were correct on all three key labels. Of 11 calls where the customer expressed a payment promise, the analysis caught 8, missed 2, and 1 could not be verified. All 7 machine calls were wrong on the cooperative label.</p></div>
+</div>
+<div class="card">
+  <h3>The 41 calls</h3><div class="cap">click a filter to narrow; call IDs are not personal data</div>
+  <div class="filters">
+    <button class="on" data-f="all">All (41)</button>
+    <button data-f="human">Human calls</button>
+    <button data-f="machine">Machine calls (7)</button>
+    <button data-f="bad">Has a wrong label</button>
+    <button data-f="deb">Has a debatable label</button>
+  </div>
+  <div class="tbl-scroll"><table id="t41"><thead><tr><th>Call ID</th><th>Date</th><th>STT</th><th>Type</th><th>Ident.</th><th>Coop.</th><th>Promise</th><th>Transcript defect</th><th>Note</th></tr></thead>
+  <tbody><tr data-kind="machine"><td class="mono">5317</td><td>1/12</td><td>old</td><td>machine</td><td><span class="v-deb">~</span></td><td><span class="v-bad">✗</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">Voicemail labelled as customer refusing</td></tr>
+<tr data-kind="human"><td class="mono">5623</td><td>1/12</td><td>old</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td class="note">foreign words in 3 customer turns</td><td class="note">Payment promise correct; STT hallucinated foreign words</td></tr>
+<tr data-kind="human"><td class="mono">5995</td><td>1/12</td><td>old</td><td>human</td><td><span class="v-deb">~</span></td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">Customer never answered; &#x27;no&#x27; means not confirmed</td></tr>
+<tr data-kind="machine"><td class="mono">5707</td><td>1/12</td><td>old</td><td>machine</td><td><span class="v-deb">~</span></td><td><span class="v-bad">✗</span></td><td><span class="v-deb">~</span></td><td class="note">-</td><td class="note">Voicemail labelled refusing; payment promise &#x27;no&#x27; should be n/a</td></tr>
+<tr data-kind="human"><td class="mono">7501</td><td>2/12</td><td>old</td><td>human</td><td><span class="v-deb">~</span></td><td><span class="v-deb">~</span></td><td><span class="v-bad">✗</span></td><td class="note">foreign words (German-like) used as evidence</td><td class="note">Promise based on hallucinated text; cannot be verified</td></tr>
+<tr data-kind="human"><td class="mono">8017</td><td>2/12</td><td>old (gpt)</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td class="note">turn order broken (all customer turns at the start)</td><td class="note">Labels correct, but the transcript is hard to audit</td></tr>
+<tr data-kind="human"><td class="mono">8137</td><td>3/12</td><td>new</td><td>human</td><td><span class="v-bad">✗</span></td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">Customer said &#x27;yes&#x27; before the amount; identity labelled no</td></tr>
+<tr data-kind="machine"><td class="mono">9559</td><td>3/12</td><td>new</td><td>machine</td><td><span class="v-ok">✓</span></td><td><span class="v-bad">✗</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">Anti-spam labelled refusing + objection=yes + negative sentiment</td></tr>
+<tr data-kind="machine"><td class="mono">9583</td><td>3/12</td><td>new</td><td>machine</td><td><span class="v-ok">✓</span></td><td><span class="v-bad">✗</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">Anti-spam labelled refusing</td></tr>
+<tr data-kind="human"><td class="mono">10885</td><td>4/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">All correct</td></tr>
+<tr data-kind="human"><td class="mono">11005</td><td>4/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">All correct (call cut off mid-sentence)</td></tr>
+<tr data-kind="human"><td class="mono">11011</td><td>4/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td><span class="v-bad">✗</span></td><td class="note">-</td><td class="note">Customer said &#x27;tomorrow&#x27; then &#x27;still Saturday&#x27;; promise labelled no</td></tr>
+<tr data-kind="human"><td class="mono">13339</td><td>4/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">All correct (refusal and objection correctly detected)</td></tr>
+<tr data-kind="human"><td class="mono">13459</td><td>4/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">&#x27;Let me think about it&#x27; ~ objection, labelled no</td></tr>
+<tr data-kind="human"><td class="mono">13933</td><td>4/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">All correct</td></tr>
+<tr data-kind="human"><td class="mono">14173</td><td>4/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">All correct</td></tr>
+<tr data-kind="human"><td class="mono">14575</td><td>4/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-deb">~</span></td><td><span class="v-deb">~</span></td><td class="note">-</td><td class="note">Customer objects but says they will pay on the due date</td></tr>
+<tr data-kind="human"><td class="mono">16375</td><td>4/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-deb">~</span></td><td><span class="v-ok">✓</span></td><td class="note">turns fragmented, only fragments</td><td class="note">Cooperative=no taken from the fragment &quot;saya&quot; (Indonesian for &quot;I&quot;; does not support it)</td></tr>
+<tr data-kind="human"><td class="mono">17155</td><td>4/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-bad">✗</span></td><td><span class="v-ok">✓</span></td><td class="note">misheard (&#x27;Kalah&#x27;, &#x27;Metode kepo&#x27;)</td><td class="note">Objection + negative sentiment from a misheard word</td></tr>
+<tr data-kind="human"><td class="mono">18055</td><td>4/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-bad">✗</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">&#x27;Halo&#x27; before the agent speaks labelled cooperative</td></tr>
+<tr data-kind="human"><td class="mono">19903</td><td>4/12</td><td>new</td><td>human</td><td><span class="v-bad">✗</span></td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">Customer said &#x27;yes&#x27; before the amount; identity labelled no</td></tr>
+<tr data-kind="machine"><td class="mono">19969</td><td>4/12</td><td>new</td><td>machine</td><td><span class="v-ok">✓</span></td><td><span class="v-bad">✗</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">Anti-spam labelled refusing</td></tr>
+<tr data-kind="human"><td class="mono">20287</td><td>4/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">&#x27;Bisa&#x27; answering the permission request: correct</td></tr>
+<tr data-kind="human"><td class="mono">20641</td><td>4/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">All correct</td></tr>
+<tr data-kind="human"><td class="mono">28597</td><td>4/12</td><td>new</td><td>human</td><td><span class="v-deb">~</span></td><td><span class="v-deb">~</span></td><td><span class="v-ok">✓</span></td><td class="note">customer speech meaningless (hallucinated)</td><td class="note">237-second call, mostly noise</td></tr>
+<tr data-kind="human"><td class="mono">30253</td><td>4/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">&#x27;No funds yet&#x27; not counted as an objection</td></tr>
+<tr data-kind="human"><td class="mono">33487</td><td>5/12</td><td>new</td><td>human</td><td><span class="v-deb">~</span></td><td><span class="v-ok">✓</span></td><td><span class="v-ok">✓</span></td><td class="note">customer speech meaningless; 451 s</td><td class="note">Agent repeated &#x27;are you still with me&#x27; many times</td></tr>
+<tr data-kind="human"><td class="mono">35161</td><td>5/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-deb">~</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">&#x27;Hmm&#x27; after the greeting labelled cooperative</td></tr>
+<tr data-kind="human"><td class="mono">35203</td><td>5/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-deb">~</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">Short non-conversational exclamation labelled refusing</td></tr>
+<tr data-kind="human"><td class="mono">35659</td><td>5/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-bad">✗</span></td><td><span class="v-bad">✗</span></td><td class="note">customer side talk captured in transcript</td><td class="note">Customer promised &#x27;tomorrow&#x27;; side talk read as negative sentiment</td></tr>
+<tr data-kind="human"><td class="mono">43405</td><td>5/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-bad">✗</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">&#x27;Halo&#x27; twice before the agent speaks labelled cooperative</td></tr>
+<tr data-kind="human"><td class="mono">47305</td><td>5/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-deb">~</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">Customer asked about the connection, not refusing</td></tr>
+<tr data-kind="human"><td class="mono">50563</td><td>5/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-bad">✗</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">&#x27;Iya&#x27; before the agent speaks labelled cooperative</td></tr>
+<tr data-kind="human"><td class="mono">56413</td><td>5/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-deb">~</span></td><td><span class="v-ok">✓</span></td><td class="note">noise / unclear speech</td><td class="note">&#x27;What is this?&#x27; labelled objection=yes</td></tr>
+<tr data-kind="human"><td class="mono">65929</td><td>5/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-bad">✗</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">&#x27;Iya&#x27; mid-greeting labelled cooperative</td></tr>
+<tr data-kind="human"><td class="mono">88495</td><td>5/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-bad">✗</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">&#x27;Dua.&#x27; labelled cooperative</td></tr>
+<tr data-kind="machine"><td class="mono">96391</td><td>7/12</td><td>new</td><td>machine</td><td><span class="v-ok">✓</span></td><td><span class="v-bad">✗</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">Anti-spam labelled refusing</td></tr>
+<tr data-kind="human"><td class="mono">99349</td><td>8/12</td><td>new</td><td>human</td><td><span class="v-deb">~</span></td><td><span class="v-deb">~</span></td><td><span class="v-deb">~</span></td><td class="note">98 s but only 4 turns (incomplete transcript)</td><td class="note">Evidence: &#x27;masuk di&#x27;</td></tr>
+<tr data-kind="human"><td class="mono">102145</td><td>9/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-bad">✗</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">&#x27;Lanjut.&#x27; before the agent speaks labelled cooperative</td></tr>
+<tr data-kind="machine"><td class="mono">109777</td><td>9/12</td><td>new</td><td>machine</td><td><span class="v-deb">~</span></td><td><span class="v-bad">✗</span></td><td><span class="v-deb">~</span></td><td class="note">-</td><td class="note">Voicemail labelled refusing; agent left a message correctly</td></tr>
+<tr data-kind="human"><td class="mono">124519</td><td>10/12</td><td>new</td><td>human</td><td><span class="v-ok">✓</span></td><td><span class="v-bad">✗</span></td><td><span class="v-ok">✓</span></td><td class="note">-</td><td class="note">&#x27;Halo/Iya&#x27; with no agent speech labelled cooperative</td></tr></tbody></table></div>
+</div>
+
+<h2 id="actions"><span class="num">07</span>Recommendations</h2>
+<p class="lede">Ordered by impact on transcript&ndash;analysis agreement. I have not created or run any task.</p>
+<div class="card"><table>
+<thead><tr><th>Priority</th><th>Action</th><th>Evidence</th><th>How to verify</th></tr></thead><tbody>
+<tr><td><span class="chip p0">P0</span></td><td><b>Classify contact_outcome before analysis</b> (human / voicemail / anti-spam / IVR); for machine calls set cooperative, objection, sentiment, payment promise = <code>not_applicable</code></td><td class="note">pattern 1: ≈90% of 417 machine calls labelled refusing</td><td class="note">machine calls with positive/negative labels must be 0; the 7 sampled machine calls must read <code>not_applicable</code></td></tr>
+<tr><td><span class="chip p0">P0</span></td><td><b>Redefine &lsquo;cooperative&rsquo;</b>: require a response to a substantive question (payment timing); ignore turns before the agent speaks and backchannels inside the greeting</td><td class="note">pattern 2: 272 yes labels with ≤ 1 customer turn</td><td class="note">re-run the 7 calls: only 20287 should stay &lsquo;yes&rsquo;</td></tr>
+<tr><td><span class="chip p1">P1</span></td><td><b>Programmatically verified evidence pointers</b>: send turn IDs to the prompt and reject a finding whose quote is not in the cited turn</td><td class="note">turn numbers match 53%, phase C 29%</td><td class="note">match rate ≥ 95% with the same query</td></tr>
+<tr><td><span class="chip p1">P1</span></td><td><b>Split the identity label</b> into <code>identity_confirmed</code> and <code>amount_disclosed_before_confirmation</code></td><td class="note">pattern 4; calls 8137 and 19903</td><td class="note">both calls read correctly; &lsquo;no&rsquo; without an amount no longer looks like a violation</td></tr>
+<tr><td><span class="chip p1">P1</span></td><td><b>Remove or calibrate confidence</b> (e.g. from quote and turn agreement)</td><td class="note">&lsquo;low&rsquo; 99.8% every day</td><td class="note">the distribution carries more than one value</td></tr>
+<tr><td><span class="chip p2">P2</span></td><td><b>Transcript quality gate</b>: flag <code>transcript_unreliable</code> when duration far exceeds turn count; return <code>not_assessable</code></td><td class="note">a 98 s call with only 4 turns; meaningless speech</td><td class="note">those calls stop producing objection / negative sentiment</td></tr>
+<tr><td><span class="chip p2">P2</span></td><td><b>Merge fragmented turns before analysis</b> (consecutive agent turns 35%)</td><td class="note">section 03</td><td class="note">median turn length rises; evidence matching rises</td></tr>
+<tr><td><span class="chip p2">P2</span></td><td><b>Build a human-labelled ground truth set of 100 calls</b> (30 machine, 30 very short, 40 random)</td><td class="note">a purposive sample cannot give precision/recall</td><td class="note">precision and recall per label with confidence intervals</td></tr>
+</tbody></table></div>
+
+<h2 id="limits"><span class="num">08</span>Limits, corrections, decisions</h2>
+<div class="grid2">
+<div class="card"><h3>Limits</h3><ul class="note-list">
+<li><b>AI judge, purposive sample.</b> 41 calls chosen to surface error types; do not read them as a population error rate.</li>
+<li><b>Text to text.</b> I did not listen to audio; if the transcript misstates the audio, the analysis can be consistent with the transcript and still wrong in reality.</li>
+<li><b>Machine and identity detection</b> uses keyword rules and is not precise.</li>
+<li><b>STT accuracy (WER) is not measured</b>; there is no reference transcript.</li>
+<li>Phase A is small (155 calls); Dec 11 is partial.</li>
+</ul></div>
+<div class="card"><h3>Corrections to my earlier claims</h3><ul class="note-list">
+<li><b>The call 8017 (&ldquo;Enggak deh&rdquo;) example is withdrawn.</b> That old-STT transcript put every customer turn at the start, so order cannot be established; the analysis label is probably right.</li>
+<li><b>&ldquo;3.7% disclosed the amount without identity&rdquo; is no longer used</b> as a compliance signal: the rule is too coarse, and the identity &lsquo;yes&rsquo; labels I checked were not shown to be wrong.</li>
+<li><b>&ldquo;4 contract hashes&rdquo; &rarr; 2 for Kraken</b>; the figure of 4 included non-Kraken calls.</li>
+<li><b>&ldquo;2,299 calls&rdquo; &rarr; 2,287</b>: the first number covered all December campaigns.</li>
+</ul></div>
+</div>
+<div class="card"><h3>Decisions needed</h3><ul class="note-list">
+<li>Approve a <b>human-labelled ground truth set of ~100 calls</b>? Without it, the P0/P1 fixes cannot be shown to work.</li>
+<li>Who owns the <b>analysis contract</b> and can approve the P0/P1 changes?</li>
+<li>Does <b>Kraken consume the findings field</b> for decisions (follow-up, DNC)? This sets how urgent patterns 1&ndash;2 are.</li>
+</ul></div>
+
+<footer>
+Built from PROD platformdb (Metabase, read-only), schema <code>suara</code>, Dec 1&ndash;11 2026 (WIB). No customer personal data: only call IDs, labels and notes.
+Supporting files: <code>manual_read_41_calls.json</code>, <code>make_viz_kraken.py</code>, <code>LAPORAN-KUALITAS-CALL-KRAKEN-DESEMBER.md</code> (Indonesian) in the same folder.
+</footer>
+</div>
+<script>
+(function(){
+  var btns = document.querySelectorAll('.filters button');
+  var rows = document.querySelectorAll('#t41 tbody tr');
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      btns.forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on');
+      var f = b.getAttribute('data-f');
+      rows.forEach(function(r){
+        var show = f === 'all'
+          || (f === 'human' && r.dataset.kind === 'human')
+          || (f === 'machine' && r.dataset.kind === 'machine')
+          || (f === 'bad' && r.querySelectorAll('.v-bad').length > 0)
+          || (f === 'deb' && (r.querySelectorAll('.v-deb').length > 0 || r.querySelectorAll('.v-bad').length > 0));
+        r.style.display = show ? '' : 'none';
+      });
+    });
+  });
+})();
+</script>
+</body></html>
